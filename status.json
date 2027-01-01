@@ -1,23 +1,17 @@
 {
   "status": "UP",
-  "response_time": 0.24530768394470215,
+  "response_time": 0.17302298545837402,
   "extra_info": null,
-  "stable_count": 1241,
+  "stable_count": 1242,
   "degraded_count": 0,
   "alert_mode": false,
-  "last_check_timestamp_utc": "2026-12-31T22:16:51.624041Z",
+  "last_check_timestamp_utc": "2027-01-01T02:52:39.166540Z",
   "recent_response_times": [
-    0.30669093132019043,
     0.31722402572631836,
-    0.24530768394470215
+    0.24530768394470215,
+    0.17302298545837402
   ],
   "history": [
-    {
-      "timestamp": "2026-12-19T23:13:16.942275Z",
-      "status": "UP",
-      "response_time": 0.378,
-      "extra_info": null
-    },
     {
       "timestamp": "2026-12-20T01:57:47.555084Z",
       "status": "UP",
@@ -310,6 +304,12 @@
       "timestamp": "2026-12-31T22:16:51.624041Z",
       "status": "UP",
       "response_time": 0.245,
+      "extra_info": null
+    },
+    {
+      "timestamp": "2027-01-01T02:52:39.166540Z",
+      "status": "UP",
+      "response_time": 0.173,
       "extra_info": null
     }
   ]
